@@ -1,8 +1,7 @@
 # tk-sae
 
 Very simple TopK sparse auto-encoder training CLI that defaults to training on input embeddings when provided a Hugging Face model ID.
-Created this because I had the need for an SAE trained on input embeddings and want to iterate. It can also take a file of
-hidden states or embeddings.
+Created this because I had the need for an SAE trained on input embeddings and want to iterate. It can also take a file of embeddings.
 
 ## Installation
 
